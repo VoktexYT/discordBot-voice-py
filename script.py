@@ -492,7 +492,7 @@ def main():
     load_dotenv()
     
     # Get token from environment variable or ask for it
-    token = "MTQxMDY0NDQ3MDc4OTA0NjM1NA.GFdtdZ.e_rK_2ViDRVX0EVapL2hJpUkEdHJsreCdkXjQI"    
+    token = "<PUT DISCORD_BOT_TOKEN>"  
     if not token:
         print("=" * 50)
         print("Discord TTS Bot Setup")
